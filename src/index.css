@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* * Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  font-family: "Inter", sans-serif;
+}
+
+.navLi {
+  @apply hidden lg:block hover:text-[#632EE3];
+}
+
+.cardImg1 {
+  background: url(./assets/vector1.png) no-repeat,
+    url(./assets/vector2.png) no-repeat right;
+  height: 100%;
+}
+
+.ticketTitle {
+  @apply text-2xl text-[#34485A] font-semibold;
+}
+
+.cardText {
+  @apply text-[14px] text-[#627382];
+}
+
+.footerTitle {
+  @apply text-[20px] text-white font-medium;
+}
+
+.footerInfo {
+  @apply text-[#A1A1AA];
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Login Issue",
+    "description": "Customer cannot log into the account.",
+    "customer": "John Doe",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "08/08/2025"
+  },
+  {
+    "id": 2,
+    "title": "Payment Failed",
+    "description": "Payment gateway rejected the transaction.",
+    "customer": "Sarah Lee",
+    "priority": "MEDIUM PRIORITY",
+    "status": "In Progress",
+    "createdAt": "08/13/2025"
+  },
+  {
+    "id": 3,
+    "title": "Slow Website",
+    "description": "Website is taking too long to load.",
+    "customer": "Michael Smith",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "08/16/2025"
+  },
+  {
+    "id": 4,
+    "title": "Feature Request",
+    "description": "Customer requested dark mode feature.",
+    "customer": "Emma Watson",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "08/17/2025"
+  },
+  {
+    "id": 5,
+    "title": "Bug in Checkout",
+    "description": "Error occurs when applying discount code.",
+    "customer": "David Brown",
+    "priority": "LOW PRIORITY",
+    "status": "In Progress",
+    "createdAt": "08/19/2025"
+  },
+  {
+    "id": 6,
+    "title": "Email Not Received",
+    "description": "Customer did not receive confirmation email.",
+    "customer": "Sophia Johnson",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "08/21/2025"
+  },
+  {
+    "id": 7,
+    "title": "Mobile App Crash",
+    "description": "App crashes after login on Android device.",
+    "customer": "Daniel Wilson",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "08/25/2025"
+  },
+  {
+    "id": 8,
+    "title": "Order Not Delivered",
+    "description": "Customer did not receive the ordered product.",
+    "customer": "Olivia Martinez",
+    "priority": "LOW PRIORITY",
+    "status": "In Progress",
+    "createdAt": "08/28/2025"
+  },
+  {
+    "id": 9,
+    "title": "Password Reset Issue",
+    "description": "Reset link is expired or not working.",
+    "customer": "William Taylor",
+    "priority": "MEDIUM PRIORITY",
+    "status": "In Progress",
+    "createdAt": "09/02/2025"
+  },
+  {
+    "id": 10,
+    "title": "UI Bug",
+    "description": "Alignment issue on homepage banner.",
+    "customer": "Ava White",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "09/10/2025"
+  },
+  {
+    "id": 11,
+    "title": "Refund Request",
+    "description": "Customer requested refund for duplicate payment.",
+    "customer": "James Anderson",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "09/14/2025"
+  },
+  {
+    "id": 12,
+    "title": "Subscription Cancel Issue",
+    "description": "Unable to cancel recurring subscription.",
+    "customer": "Isabella Thomas",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "09/25/2025"
+  }
+]

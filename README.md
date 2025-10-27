@@ -1,3 +1,7 @@
+# <a href="https://b12a07-ticket-system.netlify.app/">Live Link</a>
+
+### Using react, tailwindcss, daisyui and react-toastify.
+
 ## 1. What is JSX, and why is it used?
 
 Answer: JSX হলো JavaScript XML। এটি React এর জন্য একটি syntax extension যা JavaScript এর ভেতরে HTML এর মতো কোড লিখতে সাহায্য করে। এর মাধ্যমে কোড লেখা সহজ হয়, পড়তে সুবিধা হয় এবং dynamic data সহজে ব্যবহার করা যায়।
